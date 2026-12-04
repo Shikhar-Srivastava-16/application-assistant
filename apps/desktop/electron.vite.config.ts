@@ -6,15 +6,18 @@ export default defineConfig({
     build: { sourcemap: true },
   },
   preload: {
-    build: { sourcemap: true },
+    build: {
+      sourcemap: true,
+      rollupOptions: {
+        output: {
+          format: "cjs",
+          entryFileNames: "[name].js",
+        },
+      },
+    },
   },
   renderer: {
     plugins: [react()],
-    server: {
-      proxy: {
-        "/api": "http://127.0.0.1:8787",
-      },
-    },
     build: { sourcemap: true },
   },
 });

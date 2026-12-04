@@ -1,6 +1,7 @@
 import { randomBytes } from "node:crypto";
 import { copyFileSync, existsSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { app, BrowserWindow, ipcMain, shell } from "electron";
 import { createServer } from "@aa/server";
 
@@ -34,9 +35,10 @@ async function createWindow(): Promise<void> {
     width: 1440,
     height: 900,
     webPreferences: {
-      preload: new URL("../preload/index.mjs", import.meta.url).pathname,
+      preload: fileURLToPath(new URL("../preload/index.js", import.meta.url)),
       contextIsolation: true,
       nodeIntegration: false,
+      sandbox: false,
     },
   });
 
