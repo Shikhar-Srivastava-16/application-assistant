@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--cdp-endpoint", "http://127.0.0.1:9222"],
+      "allow": [
+        "browser_navigate",
+        "browser_snapshot",
+        "browser_click",
+        "browser_type",
+        "browser_select_option",
+        "browser_file_upload",
+        "browser_take_screenshot",
+        "browser_press_key",
+        "browser_wait_for"
+      ],
+      "deny": ["browser_evaluate", "browser_run_code"]
+    },
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-fetch"]
+    }
+  }
+}

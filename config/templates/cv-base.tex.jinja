@@ -1,0 +1,31 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\pagestyle{empty}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries {{ name }}}\\[2mm]
+{{ headline }}\\
+{{ email }} \quad {{ phone }} \quad {{ location }}\\
+{% if linkedin %}\href{https://{{ linkedin }}}{LinkedIn}\quad{% endif %}{% if github %}\href{https://{{ github }}}{GitHub}{% endif %}
+\end{center}
+
+\section*{Summary}
+{{ summary }}
+
+\section*{Experience}
+{{ experience }}
+
+\section*{Projects}
+{{ projects }}
+
+\section*{Education}
+{{ education }}
+
+\section*{Skills}
+{{ skills }}
+
+\end{document}

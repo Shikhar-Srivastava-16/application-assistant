@@ -1,0 +1,20 @@
+{
+  "name": "application-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "dev": "pnpm --filter @aa/server dev & pnpm --filter @aa/web dev",
+    "dev:web": "pnpm --filter @aa/web dev",
+    "dev:server": "pnpm --filter @aa/server dev",
+    "dev:desktop": "pnpm --filter @aa/desktop dev",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}

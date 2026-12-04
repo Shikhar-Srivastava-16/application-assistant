@@ -1,0 +1,35 @@
+{
+  "name": "@aa/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "dist": "electron-vite build && electron-builder",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aa/server": "workspace:*",
+    "@aa/ui": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^34.1.0",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.3.0"
+  },
+  "build": {
+    "appId": "local.application-assistant",
+    "productName": "Application Assistant",
+    "files": ["out/**", "config/**", "package.json"],
+    "linux": { "target": ["AppImage"], "category": "Utility" },
+    "mac": { "target": ["dmg"] },
+    "win": { "target": ["nsis"] }
+  }
+}

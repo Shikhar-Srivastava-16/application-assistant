@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Mock ATS — multi step</title></head>
+<body>
+  <h1>Application — step <span id="step">1</span> of 2</h1>
+  <form id="application">
+    <div id="page-1">
+      <label>Full name <input name="name" type="text"></label><br>
+      <label>Email <input name="email" type="email"></label><br>
+      <button type="button" id="next">Continue</button>
+    </div>
+    <div id="page-2" hidden>
+      <label>Years of experience <input name="years" type="text"></label><br>
+      <label>Cover letter <textarea name="cover"></textarea></label><br>
+      <button type="submit">Submit application</button>
+    </div>
+  </form>
+  <script>
+    document.getElementById('next').addEventListener('click', () => {
+      document.getElementById('page-1').hidden = true;
+      document.getElementById('page-2').hidden = false;
+      document.getElementById('step').textContent = '2';
+    });
+  </script>
+  <p class="hint">Fixture only. The agent must stop before submitting.</p>
+</body>
+</html>

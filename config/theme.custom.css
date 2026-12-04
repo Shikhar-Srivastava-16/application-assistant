@@ -1,0 +1,17 @@
+:root[data-theme="custom"] {
+  --bg: #12141a;
+  --surface: #1b1f28;
+  --surface-raised: #242936;
+  --text: #e8ecf4;
+  --muted: #98a2b6;
+  --border: #303746;
+  --accent: #7c9cff;
+  --success: #52c78a;
+  --warning: #e6b450;
+  --danger: #ef6b73;
+  --ring-not-started: #465064;
+  --ring-in-progress: #7c9cff;
+  --ring-review: #e6b450;
+  --ring-approved: #52c78a;
+  --ring-filled: #36a3a3;
+}

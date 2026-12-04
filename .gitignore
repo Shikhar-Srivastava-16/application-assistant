@@ -1,6 +1,65 @@
-# gitignore template for LangChain products, e.g., LangGraph, LangSmith
-# website: https://www.langchain.com/
-# website: https://www.langchain.com/langgraph
-
-# LangGraph
+# Existing LangGraph tooling
 .langgraph_api/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config/llm.local.yaml
+config/theme.local.css
+
+# Dependencies and caches
+node_modules/
+.pnpm-store/
+.vite/
+.turbo/
+cache/
+*.tsbuildinfo
+.eslintcache
+
+# Build and packaging output
+dist/
+out/
+build/
+dist-electron/
+release/
+*.AppImage
+*.deb
+*.dmg
+*.exe
+*.asar
+*.asar.unpacked/
+
+# Tests
+coverage/
+.playwright/
+playwright-report/
+test-results/
+
+# Local workspace and generated state
+data/
+workspace/
+browser-profile/
+runs/
+BACKUPS/
+*.db
+*.sqlite
+
+# LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

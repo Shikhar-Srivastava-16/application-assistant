@@ -1,0 +1,28 @@
+contact:
+  name: "Your Name"
+  email: "you@example.com"
+  phone: "+1 555 010 0000"
+  location: "City, Country"
+  linkedin: ""
+  github: ""
+headline: "Software Engineer"
+summary: "Engineer with experience building reliable software."
+sections:
+  - id: exp-1
+    type: experience
+    title: "Software Engineer — Example Corp"
+    dates: "2022 — Present"
+    text: "Built and maintained services used by customers."
+  - id: proj-1
+    type: project
+    title: "Side Project"
+    dates: "2024"
+    text: "Created an open source tool for developer productivity."
+  - id: edu-1
+    type: education
+    title: "BSc Computer Science"
+    dates: "2018 — 2022"
+    text: "University of Example"
+skills:
+  - TypeScript
+  - Python

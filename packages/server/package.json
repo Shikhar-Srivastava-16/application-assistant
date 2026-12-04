@@ -1,0 +1,30 @@
+{
+  "name": "@aa/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aa/agent": "workspace:*",
+    "@aa/core": "workspace:*",
+    "@aa/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "chokidar": "^4.0.3",
+    "fastify": "^5.2.1",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "vitest": "^3.0.5"
+  }
+}

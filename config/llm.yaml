@@ -1,0 +1,53 @@
+version: 1
+default_provider: openai
+
+providers:
+  openai:
+    kind: openai
+    api_key_env: OPENAI_API_KEY
+    base_url: https://api.openai.com/v1
+    models:
+      research: gpt-4.1-mini
+      extraction: gpt-4.1-mini
+      writing: gpt-4.1
+      form_mapping: gpt-4.1-mini
+  anthropic:
+    kind: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+    models:
+      research: claude-sonnet-4-5
+      extraction: claude-haiku-4-5
+      writing: claude-sonnet-4-5
+      form_mapping: claude-haiku-4-5
+  ollama:
+    kind: ollama
+    base_url_env: OLLAMA_BASE_URL
+    models:
+      research: qwen3:14b
+      extraction: qwen3:14b
+      writing: qwen3:32b
+      form_mapping: qwen3:14b
+
+defaults:
+  temperature: 0.3
+  max_tokens: 4000
+  timeout_ms: 120000
+  retries: 2
+  retry_backoff_ms: 1000
+
+tasks:
+  research:     { temperature: 0.2, max_tokens: 3000 }
+  extraction:   { temperature: 0.0, max_tokens: 2000 }
+  writing:      { temperature: 0.6, max_tokens: 6000 }
+  form_mapping: { temperature: 0.0, max_tokens: 2000 }
+
+prompts:
+  intake_extract: config/prompts/intake_extract.md
+  gap_analysis: config/prompts/gap_analysis.md
+  cv_tailor: config/prompts/cv_tailor.md
+  cover_letter: config/prompts/cover_letter.md
+  form_mapping: config/prompts/form_mapping.md
+
+guards:
+  tokens_per_application: 60000
+  max_iterations: 20

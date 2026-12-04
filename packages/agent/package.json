@@ -1,0 +1,26 @@
+{
+  "name": "@aa/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aa/core": "workspace:*",
+    "@aa/shared": "workspace:*",
+    "@langchain/anthropic": "^0.3.8",
+    "@langchain/core": "^0.3.40",
+    "@langchain/langgraph": "^0.2.60",
+    "@langchain/langgraph-checkpoint-sqlite": "^0.1.4",
+    "@langchain/ollama": "^0.2.0",
+    "@langchain/openai": "^0.5.5",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.1"
+  }
+}
